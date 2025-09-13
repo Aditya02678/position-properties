@@ -1,0 +1,78 @@
+.c1{
+
+
+
+background-color: yellow;
+
+    width: 400px;
+
+    height: 300px;
+position: relative;
+
+}
+
+
+.c2{
+
+background-color: navy;
+width: 150px;
+height: 125px;
+
+position: absolute;
+
+top: 0px;
+left: 0px;
+}
+
+
+.c3{
+
+
+
+    
+
+
+background-color: navy;
+width: 150px;
+height: 125px;
+
+position: absolute;
+bottom: 0px;
+left: 0px;
+
+}
+
+
+.c4{
+
+
+background-color: navy;
+
+width: 200px;
+height: 125px;
+
+
+position: absolute;
+
+top: 0px;
+right: 0px;
+
+}
+
+
+.c5{
+
+
+background-color: navy;
+
+width: 200px;
+height: 125px;
+
+
+position: absolute;
+
+bottom: 0px;
+right: 0px;
+
+}
+
